@@ -3,3 +3,5 @@ testServer.c
 *.out
 received_file.mp4
 con.md
+config.bat
+node_modules
